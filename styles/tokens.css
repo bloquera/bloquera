@@ -1,0 +1,48 @@
+/* Opt in on the redesigned region, not on the document or legacy shell. */
+[data-bloquera-theme] {
+  --bloquera-neutral-0: #fff;
+  --bloquera-navy-900: #001558;
+  --bloquera-blue-500: #0067ff;
+
+  --bloquera-bg-page: var(--bloquera-neutral-0);
+  --bloquera-text-primary: var(--bloquera-navy-900);
+  --bloquera-text-inverse: var(--bloquera-neutral-0);
+  --bloquera-text-accent: var(--bloquera-blue-500);
+  --bloquera-action-primary: var(--bloquera-blue-500);
+  --bloquera-border-accent: var(--bloquera-blue-500);
+
+  --bloquera-font-reading: var(--bloquera-font-source-reading, system-ui), sans-serif;
+  --bloquera-font-label: var(--bloquera-font-source-label, ui-monospace), monospace;
+
+  --bloquera-space-2: 8px;
+  --bloquera-space-3: 12px;
+  --bloquera-space-4: 16px;
+  --bloquera-space-5: 20px;
+  --bloquera-space-8: 32px;
+  --bloquera-border-width-control: 1px;
+  --bloquera-radius-md: 12px;
+  --bloquera-radius-lg: 20px;
+  --bloquera-shadow-overlay: 0 24px 64px 0
+    color-mix(in srgb, var(--bloquera-navy-900) 18%, transparent);
+  --bloquera-header-height-desktop: 80px;
+  --bloquera-header-height-tablet: 72px;
+  --bloquera-header-height-mobile: 64px;
+  --bloquera-button-height: 44px;
+
+  /* Figma mode values, not CSS media-query thresholds. */
+  --bloquera-container-desktop: 1200px;
+  --bloquera-container-tablet: 770px;
+  --bloquera-container-mobile: 350px;
+  --bloquera-margin-desktop: 120px;
+  --bloquera-margin-tablet: 32px;
+  --bloquera-margin-mobile: 20px;
+  --bloquera-gutter-desktop: 24px;
+  --bloquera-gutter-tablet: var(--bloquera-gutter-desktop);
+  --bloquera-gutter-mobile: 16px;
+  --bloquera-hero-size-desktop: 96px;
+  --bloquera-hero-size-tablet: 76px;
+  --bloquera-hero-size-mobile: 42px;
+  --bloquera-hero-line-desktop: 92px;
+  --bloquera-hero-line-tablet: 74px;
+  --bloquera-hero-line-mobile: 44px;
+}
